@@ -1,84 +1,79 @@
 <div align="center">
-  <h1>Hi there, I'm M MD SOHAIL AFNAN <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3670A0&center=true&vCenter=true&width=600&lines=Computer+Science+Undergrad+(AI+%26+ML);Full-Stack+Web+%26+Android+Developer;Building+Intelligent+AI+Systems" alt="Typing SVG" />
-  </a>
+
+# Hi, I'm M MD Sohail Afnan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=CSE+(AI+%26+ML)+Undergrad+%C2%B7+Presidency+University;I+build+AI+models+and+ship+them+as+real+apps;Full-Stack+Web+%C2%B7+Android+%C2%B7+Machine+Learning" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://linkedin.com/in/sohail-afnan-09431929a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sohailafnan1806@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://landauction-skrywtozwgts399ljeegtj.streamlit.app"><img src="https://img.shields.io/badge/Live%20Demo-LandAuction-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="LandAuction live demo" /></a>
+</p>
+
 </div>
 
+---
+
+### 👋 About me
+
+I'm a Computer Science undergraduate specialising in **Artificial Intelligence & Machine Learning** at Presidency University (**CGPA 8.38**).
+I enjoy taking an idea all the way, from training the model to designing the interface to deploying the app,
+so other people can actually use what I build.
+
+- 💼 **Experience:** Web Development Intern at **Plentra Technologies** (Apr – Jun 2026). Built front-end components in a live, collaborative codebase.
+- 🔬 **Research:** Computational linguistics. Comparing the limits of **CKY, PCFG Viterbi and neural span parsers**.
+- 🏆 **Events:** Built a location-aware cultural heritage platform for **Smart India Hackathon**, and presented **PulseCam** at **IEEE Tech Week 2025**.
+- 📱 **Currently:** Growing as a full-stack web and native Android developer, with a focus on polished custom UI.
+- 🤝 **Open to:** Internships and collaborations in **AI/ML engineering** and **full-stack development**.
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it does | Built with | Links |
+| :-- | :-- | :-- | :-- |
+| 🌍 **LandAuction** | Real-time land auction marketplace. Sellers trace plots on satellite imagery; buyers bid live. Race-safe bidding (two simultaneous bids can never both win), anti-sniping, geodesic area calculation, and photo galleries with generated bird's-eye views. Covered by an automated test suite. | Python · Streamlit · SQLAlchemy · Leaflet · Plotly | [**Live**](https://landauction-skrywtozwgts399ljeegtj.streamlit.app) · [Code](https://github.com/code-4fnan/LandAuction) |
+| 📄 **AI Resume Analyzer** | Analyses resumes with a **fine-tuned DistilBERT** model. | Python · Transformers · Streamlit | [**Live**](https://ai-resume-analyzer-3jslsqjf3wca9bkd5ivrx8.streamlit.app/) · [Code](https://github.com/code-4fnan/AI-Resume-Analyzer) |
+| 🚗 **Car Model Classifier** | Identifies car models from images with a deep learning classifier. | Python · Deep Learning · Streamlit | [**Live**](https://car-modelclassifier-iubffvut2lv2llozmj8wc3.streamlit.app/) · [Code](https://github.com/code-4fnan/Car-Model_Classifier) |
+| 🩺 **Oasis AI** | Deep learning model that helps diagnose rare diseases from medical scans, trained on augmented medical datasets, with a custom front end for real-time predictions. | Python · Deep Learning | [Code](https://github.com/code-4fnan/Oasis-AI) |
+| 🎬 **Script Doctor** | AI screenplay tool with a **dual-LLM architecture**: one model writes scenes, the other reviews them in a continuous feedback loop. | LLMs · Prompt Engineering | |
+| 🛒 **Student Essentials** | Full-stack e-commerce app with User, Product, Cart and Order REST modules. | Spring Boot · MongoDB | |
+
+<sub>More on my profile: <a href="https://github.com/code-4fnan/stock-ml-predictor">Stock ML Predictor</a> · <a href="https://github.com/code-4fnan/AI-Old-Photo-Colorization">AI Old Photo Colorization</a></sub>
+
+---
+
+### 🛠️ Tech stack
+
 <p align="center">
-  <a href="https://linkedin.com/in/sohail-afnan-09431929a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sohailafnan1806@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/code-4fnan" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-### 🔭 About Me
-- 🎓 **Studying:** Pursuing B.Tech in CSE (AI & ML) at Presidency University (8.38 CGPA).
-- 🧠 **Exploring:** Deepening academic research into computational linguistics, evaluating the constraints of standard CKY, PCFG Viterbi, and Neural Span Parsers.
-- 📱 **Building:** Expanding experience in full-stack web development and native Android custom UI.
-- 🌍 **Innovating:** Developing location-aware applications (like a cultural heritage platform for SIH) and presenting projects like PulseCam at IEEE Tech Week 2025.
-
-<br/>
-
-### 🛠️ Technical Arsenal
-
-<details>
-  <summary><b>💻 Languages & Core Tech</b> <i>(Click to expand)</i></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
-</details>
-
-<details>
-  <summary><b>🤖 AI & Machine Learning</b> <i>(Click to expand)</i></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/NLP-4CAF50?style=for-the-badge&logo=spacy&logoColor=white" />
-</details>
-
-<details>
-  <summary><b>⚙️ Frameworks & Databases</b> <i>(Click to expand)</i></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-  <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white" />
-</details>
-
-<br/>
-
-### 🚀 Featured Projects & Experience
-
-> **💼 Web Development Intern @ Plentra Technologies (Apr 2026 - Jun 2026)**
-> Contributed to front-end components and live real-world development workflows in a professional collaborative environment.
-
-*   **Oasis AI (Disease Diagnosis):** Engineered a deep learning model to accurately diagnose rare diseases using augmented medical datasets. Integrated with custom frontend interfaces to accept medical scanning pictures for real-time predictive inference.
-*   **Script Doctor (AI Screenplay Tool):** Designed a dual-model LLM architecture using advanced prompt engineering where one AI generates movie scenes and another reviews them in a continuous feedback loop.
-*   **Real-Time Land Auction Platform:** Built a spatial bidding single-page application using FastAPI, PostgreSQL, and Leaflet.js, featuring a live WebSocket/Redis bidding engine with strict JWT backend validation.
-*   **Student Essentials E-Commerce:** Developed a full-stack Spring Boot and MongoDB application featuring comprehensive User, Product, Cart, and Order RESTful modules.
-*   **Security & Network Monitoring:** Actively evaluating open-source network security platforms and IDPS solutions like Security Onion for robust digital defense strategies.
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-### 📊 GitHub Activity
-<p align="center">
-  <!-- Animated contribution graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=code-4fnan&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" width="100%"/>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css&perline=10" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,fastapi,spring,androidstudio&perline=10" alt="AI, ML and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,git,github&perline=10" alt="Databases and tools" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=code-4fnan&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-4fnan&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-4CAF50?style=flat-square&logo=spacy&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs%20%26%20Prompt%20Engineering-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
+
+---
+
+### 📊 GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=code-4fnan&theme=react-dark&hide_border=true&area=true" alt="Activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=code-4fnan&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-4fnan&layout=compact&theme=radical&hide_border=true" alt="Top languages" width="48%" />
+</p>
+
+<div align="center">
+  <sub>Thanks for stopping by! ⭐ a repo if something here helps you.</sub>
+</div>
