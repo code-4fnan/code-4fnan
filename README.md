@@ -35,7 +35,7 @@ so other people can actually use what I build.
 | Project | What it does | Built with | Links |
 | :-- | :-- | :-- | :-- |
 | 🌍 **LandAuction** | Real-time land auction marketplace. Sellers trace plots on satellite imagery; buyers bid live. Race-safe bidding (two simultaneous bids can never both win), anti-sniping, geodesic area calculation, and photo galleries with generated bird's-eye views. Covered by an automated test suite. | Python · Streamlit · SQLAlchemy · Leaflet · Plotly | [**Live**](https://landauction-skrywtozwgts399ljeegtj.streamlit.app) · [Code](https://github.com/code-4fnan/LandAuction) |
-| 📄 **AI Resume Analyzer** | Analyses resumes with a **fine-tuned DistilBERT** model. | Python · Transformers · Streamlit | [**Live**](https://ai-resume-analyzer-3jslsqjf3wca9bkd5ivrx8.streamlit.app/) · [Code](https://github.com/code-4fnan/AI-Resume-Analyzer) |
+| 🧠 **NeuraLearn** | AI-powered learning platform that helps learners study smarter with intelligent, AI-driven support. | AI · Machine Learning | |
 | 🚗 **Car Model Classifier** | Identifies car models from images with a deep learning classifier. | Python · Deep Learning · Streamlit | [**Live**](https://car-modelclassifier-iubffvut2lv2llozmj8wc3.streamlit.app/) · [Code](https://github.com/code-4fnan/Car-Model_Classifier) |
 | 🩺 **Oasis AI** | Deep learning model that helps diagnose rare diseases from medical scans, trained on augmented medical datasets, with a custom front end for real-time predictions. | Python · Deep Learning | [Code](https://github.com/code-4fnan/Oasis-AI) |
 | 🎬 **Script Doctor** | AI screenplay tool with a **dual-LLM architecture**: one model writes scenes, the other reviews them in a continuous feedback loop. | LLMs · Prompt Engineering | |
